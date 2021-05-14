@@ -1,0 +1,56 @@
+This Wiki page will guide you through the basics of StoryScript.
+
+## Types
+In StoryScript, Currently, there are 8 types of data. (On a Python Interpreter)
+1. Boolean (True, False value)
+2. Integer (Full number value)
+3. Float (Non-full number, Like 3.14)
+4. List
+5. Dictionary (A List of "Key:Value" pair of data)
+6. Tuple (An Unmodifiable version of List)
+7. Dynamic (A Type that can be any type)
+8. String (a Message)
+
+## Variables
+To declare a variable, You do it like this:
+
+    type name = value
+
+For example, If you wanted to declare an Integer, You could do:
+
+    int owo = 5
+
+Or use the `var` keyword. This will detect the type.
+
+**Note:** As of Writing, Type doesn't matter because I haven't implement typed variables functionality yet. So you still can do `int what = "string"`
+
+## Exceptions
+Currently, There are 6 Exceptions in StoryScript.
+1. InvalidSyntax - Something wrong with the Syntax.
+2. AlreadyDefined - The variable, function, module, or namespace is already defined.
+3. NotImplementedException - The function or module is not implemented.
+4. NotDefinedException - The exception, variable, module, namespace, or function does not exist.
+5. GeneralException - a General Exception. Mostly the Interpreter will never throw this Exception.
+6. DivideByZeroException - Dividing numbers with zero is not allowed.
+
+### Throwing exception
+To throw an Exception, You need to follow this format:
+
+    throw [Exception] [Description]
+
+The description is optional. Some Exception has a default Description, And some don't.
+For example:
+
+    throw NotImplementedException
+
+Output:
+
+    NotImplementedException: This feature is not implemented
+
+
+
+    throw AlreadyDefined "This value is already defined!"
+
+Output:
+
+    AlreadyDefined: This value is already defined!
