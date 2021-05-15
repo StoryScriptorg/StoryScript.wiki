@@ -11,6 +11,17 @@ In StoryScript, Currently, there are 8 types of data. (On a Python Interpreter)
 7. Dynamic (A Type that can be any type)
 8. String (a Message)
 
+### Abbreviations
+This will list all the Abbreviations used to Declaring a Variable for each keyword.
+1. Boolean | bool
+2. Integer | int
+3. Float   | float
+4. List    | list
+5. Dictionary | dictionary
+6. Tuple   | tuple
+7. Dynamic | dynamic
+8. String  | string
+
 ## Variables
 To declare a variable, You do it like this:
 
@@ -21,8 +32,7 @@ For example, If you wanted to declare an Integer, You could do:
     int owo = 5
 
 Or use the `var` keyword. This will detect the type.
-
-**Note:** As of Writing, Type doesn't matter because I haven't implement typed variables functionality yet. So you still can do `int what = "string"`
+And you can't assign 3.14 to Integer. Or else It will throw an Error.
 
 ## Exceptions
 Currently, There are 6 Exceptions in StoryScript.
@@ -46,6 +56,7 @@ For example:
 Output:
 
     NotImplementedException: This feature is not implemented
+
 
 
 
