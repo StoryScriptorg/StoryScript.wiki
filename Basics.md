@@ -27,6 +27,7 @@ To declare a variable, You do it like this:
 
     type name = value
 
+You can't use a Variable name starting with numbers. like `1122uwu`
 For example, If you wanted to declare an Integer, You could do:
 
     int owo = 5
@@ -42,6 +43,7 @@ Currently, There are 6 Exceptions in StoryScript.
 4. NotDefinedException - The exception, variable, module, namespace, or function does not exist.
 5. GeneralException - a General Exception. Mostly the Interpreter will never throw this Exception.
 6. DivideByZeroException - Dividing numbers with zero is not allowed.
+7. InvalidValue - The input value is invalid.
 
 ### Throwing exception
 To throw an Exception, You need to follow this format:
