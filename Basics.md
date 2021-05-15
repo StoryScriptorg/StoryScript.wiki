@@ -57,8 +57,7 @@ Output:
 
     NotImplementedException: This feature is not implemented
 
-
-
+Example 2:
 
     throw AlreadyDefined "This value is already defined!"
 
