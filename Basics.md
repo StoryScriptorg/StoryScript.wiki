@@ -27,10 +27,34 @@ To declare a variable, You do it like this:
 
     type name = value
 
-You can't use a Variable name starting with numbers. like `1122uwu`
+You can't use a variable name starting with numbers. like `1122uwu`
 For example, If you wanted to declare an Integer, You could do:
 
     int owo = 5
 
 Or use the `var` keyword. This will detect the type.
 And you can't assign 3.14 to Integer. Or else It will throw an Error.
+
+## Deleting a Variable
+To delete a variable you use `del` keyword.
+
+    var a = 10
+    del a
+
+## Checking a variable type
+Use typeof function to check the type of the Variable or Data.
+
+    var a = 10
+    typeof (a)
+
+Output:
+
+    Types.Integer
+
+Another example:
+
+    typeof ("owo")
+
+Output:
+
+    Types.String
