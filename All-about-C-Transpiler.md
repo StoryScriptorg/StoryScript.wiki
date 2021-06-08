@@ -24,7 +24,7 @@ python processor.py --input [input] --output [output]
 These Changes will break some codes.
 - No dynamics (yet)
 - No string support (yet)
-# Extra changes
+## Extra changes
 These changes will add extra features that the Original REPL version doesn't have.
 - The variable that wants to be allocated on Heap allocation needed the `heap` keyword. Otherwise will be a normal Stack allocation.
 ```
