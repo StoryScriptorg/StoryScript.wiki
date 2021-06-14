@@ -36,4 +36,3 @@ These changes will add extra features that the Original REPL version doesn't hav
 ```
 int heap a
 ```
-- Multiple Numbers Mathematics support
