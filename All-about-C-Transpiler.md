@@ -18,12 +18,18 @@ And you can also do this pattern:
 ```
 python processor.py --input [input] --output [output]
 ```
+#### Flags
+
+| Full version | Short version | Description |
+|--------------|---------------|-------------|
+--input|-i|The input file you wanted.
+--output|-o|The output file you wanted.
+--no-auto-reallocate|-no-realloc|Disable auto String memory re-allocation.
 
 # Major Changes
 ## Breaking changes
 These Changes will break some codes.
 - No dynamics (yet)
-- No string support (yet)
 ## Extra changes
 These changes will add extra features that the Original REPL version doesn't have.
 - The variable that wants to be allocated on Heap allocation needed the `heap` keyword. Otherwise will be a normal Stack allocation.
